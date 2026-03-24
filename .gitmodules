@@ -1,0 +1,3 @@
+[submodule "seq2pat"]
+	path = seq2pat
+	url = https://github.com/fidelity/seq2pat.git
