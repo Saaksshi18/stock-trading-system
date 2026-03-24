@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Data files (too large for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+
+# Model files (too large for GitHub)
+models/model.pkl
+models/*.png
+
+# Node
+frontend/node_modules/
+
+# Environment
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
